@@ -1,0 +1,86 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #fafafa;
+  color: #333;
+  padding: 20px;
+}
+
+/* Grid layout til computer */
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* 3 kolonner */
+  gap: 30px; /* mellemrum mellem kolonnerne */
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* Generel styling */
+.col h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.col p {
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.col-2 img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsivt til mobil */
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* 1 kolonne */
+  }
+
+  .col-1 h1 {
+    font-size: 1.8rem;
+  }
+
+  .col-2 img {
+    width: 100%;
+  }
+}
+footer.layout-skitser {
+  margin-top: 60px;
+  padding: 30px 20px;
+  border-top: 1px solid #ddd;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+footer.layout-skitser .skitse {
+  margin-bottom: 40px;
+}
+
+footer.layout-skitser h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #444;
+  font-weight: normal;
+}
+
+footer.layout-skitser img {
+  max-width: 700px; /* gør billedet pænt og ikke for stort */
+  width: 100%; /* skalerer automatisk på mobil */
+  height: auto;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin: 0 auto;
+  display: block;
+}
